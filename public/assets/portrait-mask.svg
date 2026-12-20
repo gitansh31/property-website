@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1384 1136" preserveAspectRatio="none">
+  <defs>
+    <filter id="soft"><feGaussianBlur stdDeviation="2.2"/></filter>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.51" stop-color="white"/>
+      <stop offset="0.65" stop-color="white" stop-opacity=".96"/>
+      <stop offset="0.76" stop-color="white" stop-opacity=".72"/>
+      <stop offset="0.86" stop-color="white" stop-opacity=".15"/>
+      <stop offset="0.94" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#fade)" filter="url(#soft)" d="M 118 1040 L 121 926 Q 125 856 164 836
+ L 179 820 L 212 785 L 241 749 L 263 738 L 286 716
+ Q 294 686 314 684 L 328 666 Q 332 645 352 638
+ Q 355 620 388 599 C 395 555 415 531 440 525
+ L 535 510 Q 572 492 608 483 L 591 449 Q 581 446 578 427
+ Q 561 389 561 357 L 566 351 Q 559 314 562 279
+ L 568 244 L 568 219 Q 568 207 581 195 L 602 175
+ L 635 165 Q 664 149 682 157 L 703 167 Q 749 167 761 198
+ L 768 213 Q 786 186 812 228 L 810 245 L 814 250
+ Q 805 279 809 315 L 810 341 Q 822 357 811 393
+ L 809 419 Q 805 437 800 435 L 789 471 L 804 479
+ L 822 495 L 899 521 Q 963 531 1026 557 Q 1040 562 1041 602
+ Q 1044 628 1064 648 L 1073 678 L 1086 706
+ Q 1104 707 1102 728 Q 1126 735 1127 764
+ Q 1146 776 1150 795 L 1175 827 L 1181 840
+ L 1215 891 L 1252 963 L 1255 1040 Z
+ M 347 889 Q 399 845 435 789 L 455 919 Z
+ M 930 925 L 967 829 Q 995 839 1018 913 Z" fill-rule="evenodd"/>
+</svg>

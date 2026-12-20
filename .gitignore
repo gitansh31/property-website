@@ -1,0 +1,9 @@
+/private/
+.env
+__pycache__/
+
+/previews/
+.DS_Store
+.env.*
+!.env.example
+/property-broker-website-plan-optimized.md
