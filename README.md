@@ -1,6 +1,3 @@
-# property-website
-Portfolio Website for father
-
 # Devendra Pujari & Associates
 
 ## Local preview
