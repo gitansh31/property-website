@@ -108,11 +108,11 @@ class Handler(BaseHTTPRequestHandler):
             return self.send(200, f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n' if os.getenv('SITE_URL') else 'User-agent: *\nDisallow: /\n', 'text/plain')
         if path in ('/', '/index.html'):
             html = (ROOT/'index.html').read_text(encoding='utf-8')
-            html = html.replace('<form hidden ', '<form ').replace('class="email-fallback"', 'class="email-fallback" hidden')
+            html = html.replace('class="enquiry-fields" disabled', 'class="enquiry-fields"').replace('class="email-fallback"', 'class="email-fallback" hidden')
             html = html.replace('content="public/assets/share.jpg"', f'content="{BASE}/public/assets/share.jpg"')
             html = html.replace('</head>', f'<link rel="canonical" href="{BASE}/"><meta property="og:url" content="{BASE}/"></head>')
             if not MAIL:
-                html = html.replace('</p>\n    <button class="mag', ' Local preview saves entries on this device only.</p>\n    <button class="mag')
+                html = html.replace('</p>\n      <button class="mag', ' Local preview saves entries on this device only.</p>\n      <button class="mag')
             return self.send(200,html)
         # Keep legacy asset URLs working without serving the repository root.
         relative = path.removeprefix('/public/').lstrip('/')

@@ -8,7 +8,7 @@ The default local inbox is `private/enquiries.jsonl`. Each saved line contains o
 
 ## Publishing layout
 
-The homepage is `index.html` at the repository root. Preserve the `public/` subdirectory beside it. For a static build, copy just those two entries into a clean publish directory. Publishing only `public/` omits the homepage. Never serve the whole local working directory. Static hosting shows an email link until a form backend is connected. The Python preview enables the local form.
+The homepage is `index.html` at the repository root. Preserve the `public/` subdirectory beside it. For a static build, copy just those two entries into a clean publish directory. Publishing only `public/` omits the homepage. Never serve the whole local working directory. Static hosting shows the enquiry form with submission disabled and an email link until a form backend is connected. The Python preview enables the local form.
 
 ## Before launch
 

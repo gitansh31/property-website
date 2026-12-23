@@ -64,7 +64,7 @@ form.addEventListener('input', e => {
 });
 form.addEventListener('submit', async e => {
   e.preventDefault();
-  if (submit.disabled) return;
+  if (submit.matches(':disabled')) return;
   const data = new URLSearchParams(new FormData(form));
   const warnings = {};
   if (!data.get('name').trim()) warnings.name = 'Enter your name.';

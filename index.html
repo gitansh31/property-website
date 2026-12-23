@@ -201,23 +201,24 @@
     </address>
   </div>
   <div id="enquiry" tabindex="-1">
-    <div class="email-fallback">
-      <h2>Send an enquiry</h2>
-      <p>Include the area, property type and a number where I can reach you.</p>
-      <a class="mag btn enquiry-button" href="mailto:devpujari73@gmail.com?subject=Property%20enquiry"><span><img class="contact-logo" src="public/assets/gmail.svg" width="23" height="23" alt="">Email Devendra</span></a>
-    </div>
-  <form hidden action="enquiries" method="post" aria-labelledby="enquiry-title">
+  <form action="enquiries" method="post" aria-labelledby="enquiry-title">
     <h2 id="enquiry-title">Send an enquiry</h2>
-    <div class="fields">
-      <label>Name *<input name="name" autocomplete="name" required maxlength="100"><small id="name-error"></small></label>
-      <label>Phone *<input name="phone" type="tel" autocomplete="tel" required maxlength="25"><small id="phone-error"></small></label>
-      <label>Interest *<select name="interest" required><option value="">Select interest</option><option value="Buy">Buy</option><option value="Sell">Sell</option><option value="Rent">Rent</option><option value="Invest">Invest</option><option value="Advisory">Advisory</option><option value="Other">Other</option></select><small id="interest-error"></small></label>
-      <label>Email <span>(optional)</span><input name="email" type="email" autocomplete="email" maxlength="254"><small id="email-error"></small></label>
-      <label class="wide">Message <span>(optional)</span><textarea rows="3" name="message" maxlength="2000" placeholder="Locality, budget or a good time to call"></textarea><small id="message-error"></small></label>
-      <label hidden aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+    <div class="email-fallback">
+      <p>Online sending is temporarily unavailable. Please call, use WhatsApp or email Devendra.</p>
+      <a href="mailto:devpujari73@gmail.com?subject=Property%20enquiry">Email Devendra</a>
     </div>
-    <p class="privacy">We’ll use your details to respond to your property enquiry.</p>
-    <button class="mag btn gold" type="submit"><span>Submit enquiry <svg aria-hidden="true" class="icon "><use href="#i-arrow"/></svg></span></button>
+    <fieldset class="enquiry-fields" disabled>
+      <div class="fields">
+        <label>Name *<input name="name" autocomplete="name" required maxlength="100"><small id="name-error"></small></label>
+        <label>Phone *<input name="phone" type="tel" autocomplete="tel" required maxlength="25"><small id="phone-error"></small></label>
+        <label>Interest *<select name="interest" required><option value="">Select interest</option><option value="Buy">Buy</option><option value="Sell">Sell</option><option value="Rent">Rent</option><option value="Invest">Invest</option><option value="Advisory">Advisory</option><option value="Other">Other</option></select><small id="interest-error"></small></label>
+        <label>Email <span>(optional)</span><input name="email" type="email" autocomplete="email" maxlength="254"><small id="email-error"></small></label>
+        <label class="wide">Message <span>(optional)</span><textarea rows="3" name="message" maxlength="2000" placeholder="Locality, budget or a good time to call"></textarea><small id="message-error"></small></label>
+        <label hidden aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      </div>
+      <p class="privacy">We’ll use your details to respond to your property enquiry.</p>
+      <button class="mag btn gold" type="submit"><span>Submit enquiry <svg aria-hidden="true" class="icon "><use href="#i-arrow"/></svg></span></button>
+    </fieldset>
     <div id="result" role="status" tabindex="-1"></div>
     <div id="retry" hidden><a href="tel:+919926841419">Call Devendra</a> or <a href="https://wa.me/919926841419?text=Hello%20Devendra%20ji%2C%20I%E2%80%99d%20like%20to%20discuss%20a%20property%20in%20Indore."><img class="contact-logo wa-logo" src="public/assets/whatsapp.svg" width="23" height="23" alt="">use WhatsApp</a>.</div>
   </form>

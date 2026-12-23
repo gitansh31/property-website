@@ -1,4 +1,5 @@
 const hindi = {
+  "Online sending is temporarily unavailable. Please call, use WhatsApp or email Devendra.": "अभी फ़ॉर्म से पूछताछ भेजने की सुविधा उपलब्ध नहीं है। कृपया देवेन्द्र को कॉल, वॉट्सऐप या ईमेल करें।",
   "Email Devendra": "ईमेल करें",
   "Include the area, property type and a number where I can reach you.": "इलाका, प्रॉपर्टी का प्रकार और अपना संपर्क नंबर लिखें।",
   "Scroll to services": "सेवाओं पर जाएँ",

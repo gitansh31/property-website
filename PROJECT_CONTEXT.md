@@ -31,4 +31,4 @@ The browser requests JSON with `ok`, `message` and optional field-specific `erro
 
 ## Static hosting
 
-Publish index.html and public/ together. The static site offers email, phone and WhatsApp. The Python server enables the enquiry form locally. Hosted form delivery is deferred.
+Publish index.html and public/ together. The static site offers email, phone and WhatsApp. The Python server enables the enquiry form locally. The hosted form is visible with submission disabled until delivery is connected.
