@@ -1,4 +1,6 @@
 const hindi = {
+  "Email Devendra": "ईमेल करें",
+  "Include the area, property type and a number where I can reach you.": "इलाका, प्रॉपर्टी का प्रकार और अपना संपर्क नंबर लिखें।",
   "Scroll to services": "सेवाओं पर जाएँ",
   "Home": "होम",
   "Explore": "त्वरित लिंक",

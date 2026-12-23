@@ -141,7 +141,7 @@ footer a:not(.brand){font-size:14px;white-space:nowrap}
   .split{gap:36px;grid-template-columns:1fr}
   .sketch{grid-row:2;max-width:480px;margin:auto}
   #contact{grid-template-columns:1fr}
-  form{grid-row:1}
+  #enquiry{grid-row:1}
   footer .wrap{flex-wrap:wrap}footer small{order:3;width:100%}
 }
 @media(max-width:700px){
@@ -461,7 +461,11 @@ html:lang(hi) .eyebrow{font-size:15px}
 
 /* Keep anchor targets clear of the persistent navigation. */
 html{--bar:clamp(78px,6vw,96px);scroll-padding-top:var(--bar)}
-form h2{scroll-margin-top:12px}
+#enquiry{scroll-margin-top:12px;min-width:0}
+.email-fallback{padding:clamp(22px,4vw,56px);background:var(--navy);color:white;border-radius:12px}
+.email-fallback h2{font-size:clamp(30px,3vw,42px);margin:0 0 16px}
+.email-fallback p{color:#e2e8f0;margin-bottom:22px}
+.email-fallback .btn>span{padding-inline:16px}
 header.dark{position:sticky;top:0;z-index:8;border:0;box-shadow:0 4px 20px #06122424;transition:background-color .22s,box-shadow .22s}
 header.blended{margin-bottom:calc(-1 * var(--bar))}
 header.blended:not(.scrolled,.expanded){background:transparent;box-shadow:none}

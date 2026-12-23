@@ -103,17 +103,20 @@ class Handler(BaseHTTPRequestHandler):
         if path == '/received':
             return self.send(200,page('Thank you. Your enquiry has been sent to Devendra.' if MAIL else 'Preview enquiry saved locally. No email was sent.'))
         if path == '/sitemap.xml':
-            return self.send(200,f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}/</loc></url><url><loc>{BASE}/why-choose-us.html</loc></url></urlset>', 'application/xml')
+            return self.send(200,f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}/</loc></url><url><loc>{BASE}/public/why-choose-us.html</loc></url></urlset>', 'application/xml')
         if path == '/robots.txt':
             return self.send(200, f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n' if os.getenv('SITE_URL') else 'User-agent: *\nDisallow: /\n', 'text/plain')
         if path in ('/', '/index.html'):
-            html = (PUBLIC/'index.html').read_text(encoding='utf-8')
-            html = html.replace('content="/assets/share.jpg"', f'content="{BASE}/assets/share.jpg"')
+            html = (ROOT/'index.html').read_text(encoding='utf-8')
+            html = html.replace('<form hidden ', '<form ').replace('class="email-fallback"', 'class="email-fallback" hidden')
+            html = html.replace('content="public/assets/share.jpg"', f'content="{BASE}/public/assets/share.jpg"')
             html = html.replace('</head>', f'<link rel="canonical" href="{BASE}/"><meta property="og:url" content="{BASE}/"></head>')
             if not MAIL:
                 html = html.replace('</p>\n    <button class="mag', ' Local preview saves entries on this device only.</p>\n    <button class="mag')
             return self.send(200,html)
-        file = (PUBLIC / path.lstrip('/')).resolve()
+        # Keep legacy asset URLs working without serving the repository root.
+        relative = path.removeprefix('/public/').lstrip('/')
+        file = (PUBLIC / relative).resolve()
         if not file.is_relative_to(PUBLIC) or not file.is_file():
             return self.send(404,(PUBLIC/'404.html').read_bytes())
         self.send(200,file.read_bytes(),guess_type(file.name)[0] or 'application/octet-stream')

@@ -7,7 +7,7 @@ Read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) for the product decisions and open
 - Check `git status -sb`, the current branch and recent commits. Preserve unrelated work. Use the personal repository `gitansh31/property-website` and repository-local Git settings. Leave global Git, company credentials and SSH defaults alone.
 - On the original development machine there may be two checkouts. Check `git rev-parse --show-object-format` and `git branch -vv`. If the outer checkout is SHA-1 and `.git/github-sha256` exists, the latter is the GitHub checkout. Run Git and preview commands from the same checkout you edit. A normal clone needs no nested checkout. Never copy keys between checkouts.
 - Run `DELIVERY=local SITE_URL= python3 server.py` from the project root with Python 3.10+. Open http://127.0.0.1:8765/ and /?lang=hi. Set PORT to another free port if needed. There is no frontend build or runtime dependency installation.
-- Keep private inputs, inbox data, previews, credentials and machine-specific configuration out of commits. Only files in `public/` are intended for web visitors. The original plan includes private handoff notes.
+- Keep private inputs, inbox data, previews, credentials and machine-specific configuration out of commits. Only the root `index.html` and files in `public/` are intended for web visitors. The original plan includes private handoff notes.
 
 ## Editing conventions
 

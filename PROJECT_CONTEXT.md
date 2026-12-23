@@ -13,9 +13,9 @@ This is the bilingual website for Devendra Pujari & Associates in Indore. Visito
 
 ## Code map
 
-| File under public/ | Responsibility |
+| File under public/ unless marked | Responsibility |
 | --- | --- |
-| index.html | Hero, services, areas, story and press, process, recognition, contact form and structured data |
+| index.html (repository root) | Hero, services, areas, story and press, process, recognition, contact form and structured data |
 | why-choose-us.html | Separate page with reasons and links back to homepage sections |
 | style.css | Shared layout, typography, breakpoints and motion |
 | navigation.js and magnet.js | Shared menu, scroll state, active links and contact interactions |
@@ -29,8 +29,6 @@ The local Python server serves the site at the domain root. The form posts URL-e
 
 The browser requests JSON with `ok`, `message` and optional field-specific `errors`. Without JavaScript, a successful POST redirects to `/received`. Local delivery writes to ignored `private/enquiries.jsonl`. SMTP delivery uses environment variables and skips that file. See the README for settings.
 
-## Hosting work still open
+## Static hosting
 
-The goal is a free shareable link with working enquiries. Netlify with Netlify Forms was proposed. No Netlify integration or verified live deployment is recorded here. A static upload of `public/` alone leaves the current Python endpoint unavailable.
-
-If that hosting path is selected, configure form detection and spam protection, adapt the current JSON-dependent submit handler, and preserve local testing. Recreate the server-generated canonical URL, social metadata, robots and sitemap behaviour as appropriate. Confirm who receives notifications, review publication of personal documents and signatures, then verify both dashboard receipt and email delivery with an authorized test. A success screen alone does not confirm email delivery.
+Publish index.html and public/ together. The static site offers email, phone and WhatsApp. The Python server enables the enquiry form locally. Hosted form delivery is deferred.

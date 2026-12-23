@@ -6,6 +6,10 @@ From this folder run `python3 server.py` (Python 3.10 or newer). Visit http://12
 
 The default local inbox is `private/enquiries.jsonl`. Each saved line contains one enquiry and its UTC timestamp. It is outside the served folder and excluded from Git. Use dummy details during review, keep the file private and remove entries when no longer needed. Local mode sends no emails. Phone and WhatsApp buttons open real contact destinations.
 
+## Publishing layout
+
+The homepage is `index.html` at the repository root. Preserve the `public/` subdirectory beside it. For a static build, copy just those two entries into a clean publish directory. Publishing only `public/` omits the homepage. Never serve the whole local working directory. Static hosting shows an email link until a form backend is connected. The Python preview enables the local form.
+
 ## Before launch
 
 - Review the copy, contact numbers, address spelling, brokerage process and experience with Devendra. Confirm office pin and registration status before adding directions, RERA details or certificate links. No tracking is installed.
@@ -16,7 +20,7 @@ The default local inbox is `private/enquiries.jsonl`. Each saved line contains o
 
 ## Maintenance
 
-Edit public/index.html for copy, structured data and contact links, public/style.css for layout and public/main.js for interactions. Replace generated illustrations with approved photographs in public/assets using matching WebP (full and small) and JPEG variants. Update share.jpg and the illustration notice as needed. See ARTWORK.md for the generation prompts. Font license files accompany the locally hosted fonts.
+Edit index.html for copy, structured data and contact links, public/style.css for layout and public/main.js for interactions. Replace generated illustrations with approved photographs in public/assets using matching WebP (full and small) and JPEG variants. Update share.jpg and the illustration notice as needed. See ARTWORK.md for the generation prompts. Font license files accompany the locally hosted fonts.
 
 ## Newspaper and recognition gallery
 
@@ -28,4 +32,4 @@ To refresh the images with Node and Sharp 0.35 installed, use tools/photos.cjs w
 
 Use the globe in the header to switch languages. Direct links can end in /?lang=hi or /?lang=en. An explicit choice overrides the saved language for that browser. English is the default. Language switching requires JavaScript. The clipping and certificates retain their original lettering.
 
-When editing public/index.html or form messages, update the matching English keys and Hindi translations in public/hindi.js. Keep option values stable for the enquiry endpoint. The two Devanagari typefaces are hosted locally.
+When editing index.html or form messages, update the matching English keys and Hindi translations in public/hindi.js. Keep option values stable for the enquiry endpoint. The two Devanagari typefaces are hosted locally.

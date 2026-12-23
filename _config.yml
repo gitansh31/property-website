@@ -1,0 +1,12 @@
+# Keep development files out of a branch-based GitHub Pages build.
+exclude:
+  - AGENTS.md
+  - ARTWORK.md
+  - LICENSE
+  - PROJECT_CONTEXT.md
+  - README.md
+  - server.py
+  - tools
+  - google
+  - private
+  - previews

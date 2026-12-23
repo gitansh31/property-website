@@ -13,8 +13,8 @@ async function showSlide(index) {
     const picture = pictures[0].cloneNode(true);
     picture.className = '';
     const image = picture.querySelector('img');
-    picture.querySelector('source').srcset = 'assets/'+name+'-small.webp 920w, assets/'+name+'.webp 1774w';
-    image.src = 'assets/'+name+'.jpg';
+    picture.querySelector('source').srcset = 'public/assets/'+name+'-small.webp 920w, public/assets/'+name+'.webp 1774w';
+    image.src = 'public/assets/'+name+'.jpg';
     pictures[target] = picture;
     $('.scene').append(picture);
   }
